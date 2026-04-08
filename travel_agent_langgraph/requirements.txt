@@ -1,0 +1,7 @@
+google-cloud-aiplatform[agent_engines]>=1.145.0
+langgraph>=1.1.6
+pyOpenSSL>=26.0.0
+langchain-google-vertexai
+google-cloud-modelarmor
+python-dotenv
+ruff

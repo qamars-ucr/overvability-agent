@@ -1,0 +1,9 @@
+# Exclude everything in .dockerignore
+#!include:.dockerignore
+
+# Security: Explicitly prevent environment variables from uploading
+.env
+.env.*
+
+# Google Cloud specific
+.gcloudignore

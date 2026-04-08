@@ -1,0 +1,8 @@
+google-adk>=1.18.0
+a2a-sdk>=0.3.4
+google-cloud-modelarmor
+google-cloud-aiplatform>=1.126.1
+uvicorn
+starlette
+python-dotenv
+ruff

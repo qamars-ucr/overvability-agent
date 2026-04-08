@@ -1,0 +1,23 @@
+# Security: Prevent environment variables from being baked into the image
+.env
+.env.*
+
+# Git
+.git/
+.gitignore
+
+# Python caches and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+.venv/
+env.bak/
+venv.bak/
+
+# Linting/Formatting caches
+.ruff_cache/
+ruff
